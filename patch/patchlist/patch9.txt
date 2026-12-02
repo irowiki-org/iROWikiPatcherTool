@@ -246,6 +246,7 @@
 //1241 navigation_fix.gpf
 //1242 iteminfo.rgz
 //1243 iteminfo.rgz
-1244 iteminfo.rgz
+//1244 iteminfo.rgz
 1245 navigation_fix.gpf
 1246 bundle_all_edits.gpf
+1247 iteminfo.rgz
