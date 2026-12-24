@@ -255,4 +255,4 @@
 1250 navigation_fix.gpf
 //1251 clientinfo.gpf
 //1252 data_folder.rgz
-1252 clientinfo.gpf
+//1252 clientinfo.gpf
