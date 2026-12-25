@@ -248,7 +248,7 @@
 //1243 iteminfo.rgz
 //1244 iteminfo.rgz
 //1245 navigation_fix.gpf
-1246 bundle_all_edits.gpf
+//1246 bundle_all_edits.gpf
 //1247 iteminfo.rgz
 1248 questinfo.rgz
 1249 iteminfo.rgz
@@ -259,3 +259,4 @@
 //1251 navigation_fix.gpf
 //1252 navigation_fix.gpf
 1253 navigation_fix.gpf
+1254 bundle_all_edits.gpf
